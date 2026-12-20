@@ -4,7 +4,6 @@
       "esnext",
       "dom",
       "dom.iterable",
-      "deno.ns",
       "dom.asynciterable"
     ]
   },
